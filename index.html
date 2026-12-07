@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Enjoy delicious burgers, pizza, pasta and more at Feane Restaurant.">
+    <title>Feane | Restaurant</title>
+    <link rel="icon" href="./images/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Header and hero -->
+    <section class="hero" id="home">
+        <header class="site-header">
+            <div class="container nav-container">
+                <a class="brand" href="#home">Feane</a>
+
+                <button class="menu-toggle" id="menuToggle" type="button" title="Open navigation" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+
+                <nav class="main-nav" id="mainNav" title="Main navigation">
+                    <a class="nav-link active" href="#home">Home</a>
+                    <a class="nav-link" href="#menu">Menu</a>
+                    <a class="nav-link" href="#about">About</a>
+                    <a class="nav-link" href="#book">Book Table</a>
+                    <div class="nav-icons" title="Quick links">
+                        <a href="#book" title="Book a table">♙</a>
+                        <a href="#menu" title="View menu">⌕</a>
+                        <button class="cart-link" type="button" title="Shopping cart">🛒<span id="cartCount">0</span></button>
+                    </div>
+                    <a class="btn order-btn" href="#menu">Order Online</a>
+                </nav>
+            </div>
+        </header>
+
+        <div class="container hero-content">
+            <div class="hero-copy">
+                <h1>Enjoy Your Meal</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Esse fugiat exercitationem alias, sed inventore voluptate et suscipit culpa voluptatem officiis molestias, accusantium cupiditate quibusdam.</p>
+                <a class="btn" href="#menu">Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- Special offers -->
+        <section class="offers section-space" title="Special offers">
+            <div class="container offer-grid">
+                <article class="offer-card">
+                    <img src="./images/o1.jpg" alt="A freshly made burger">
+                    <div class="offer-copy">
+                        <h2>Tasty Thursdays</h2>
+                        <p><strong>20%</strong> <span>off</span></p>
+                        <a class="btn small-btn" href="#menu">Order Now</a>
+                    </div>
+                </article>
+                <article class="offer-card">
+                    <img src="./images/o2.jpg" alt="Freshly baked pizza">
+                    <div class="offer-copy">
+                        <h2>Pizza Days</h2>
+                        <p><strong>15%</strong> <span>off</span></p>
+                        <a class="btn small-btn" href="#menu">Order Now</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Menu -->
+        <section class="menu-section section-space" id="menu">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Our Menu</h2>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="food-card">
+                        <div class="food-image"><img class="food-photo--pizza" src="./images/f1.png" alt="Delicious pizza with toppings"></div>
+                        <div class="food-info"><h3>Delicious Pizza</h3><p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque.</p><div class="food-bottom"><span>$20</span><button class="add-cart" type="button" title="Add Delicious Pizza to cart">🛒</button></div></div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image"><img class="food-photo--burger" src="./images/f2.png" alt="Classic beef burger"></div>
+                        <div class="food-info"><h3>Delicious Burger</h3><p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque.</p><div class="food-bottom"><span>$15</span><button class="add-cart" type="button" title="Add Delicious Burger to cart">🛒</button></div></div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image"><img class="food-photo--pizza" src="./images/f3.png" alt="Pizza topped with vegetables"></div>
+                        <div class="food-info"><h3>Delicious Pizza</h3><p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque.</p><div class="food-bottom"><span>$17</span><button class="add-cart" type="button" title="Add Delicious Pizza to cart">🛒</button></div></div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image"><img class="food-photo--pasta" src="./images/f4.png" alt="Pasta salad on a plate"></div>
+                        <div class="food-info"><h3>Delicious Pasta</h3><p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque.</p><div class="food-bottom"><span>$18</span><button class="add-cart" type="button" title="Add Delicious Pasta to cart">🛒</button></div></div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image"><img class="food-photo--fries" src="./images/f5.png" alt="Golden french fries"></div>
+                        <div class="food-info"><h3>French Fries</h3><p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque.</p><div class="food-bottom"><span>$10</span><button class="add-cart" type="button" title="Add French Fries to cart">🛒</button></div></div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image"><img class="food-photo--pizza" src="./images/f6.png" alt="Round pizza with fresh toppings"></div>
+                        <div class="food-info"><h3>Delicious Pizza</h3><p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque.</p><div class="food-bottom"><span>$15</span><button class="add-cart" type="button" title="Add Delicious Pizza to cart">🛒</button></div></div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image"><img class="food-photo--burger" src="./images/f7.png" alt="Crispy chicken burger"></div>
+                        <div class="food-info"><h3>Tasty Burger</h3><p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque.</p><div class="food-bottom"><span>$12</span><button class="add-cart" type="button" title="Add Tasty Burger to cart">🛒</button></div></div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image"><img class="food-photo--burger" src="./images/f8.png" alt="Grilled burger with lettuce"></div>
+                        <div class="food-info"><h3>Tasty Burger</h3><p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque.</p><div class="food-bottom"><span>$14</span><button class="add-cart" type="button" title="Add Tasty Burger to cart">🛒</button></div></div>
+                    </article>
+                    <article class="food-card">
+                        <div class="food-image"><img class="food-photo--pasta" src="./images/f9.png" alt="Pasta with tomato sauce"></div>
+                        <div class="food-info"><h3>Delicious Pasta</h3><p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque.</p><div class="food-bottom"><span>$10</span><button class="add-cart" type="button" title="Add Delicious Pasta to cart">🛒</button></div></div>
+                    </article>
+                </div>
+                <div class="menu-more"><a class="btn" href="#book">View More</a></div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="about-section section-space" id="about">
+            <div class="container about-grid">
+                <div class="about-image"><img src="./images/about-img.png" alt="Burger ingredients arranged in layers"></div>
+                <div class="about-copy">
+                    <h2>We Are Feane</h2>
+                    <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text.</p>
+                    <a class="btn" href="#book">Read More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking -->
+        <section class="booking-section section-space" id="book">
+            <div class="container">
+                <h2 class="script-heading">Book A Table</h2>
+                <div class="booking-grid">
+                    <form class="booking-form" id="bookingForm">
+                        <label class="sr-only" for="name">Your Name</label>
+                        <input id="name" name="name" type="text" placeholder="Your Name" required>
+                        <label class="sr-only" for="phone">Phone Number</label>
+                        <input id="phone" name="phone" type="tel" placeholder="Phone Number" required>
+                        <label class="sr-only" for="email">Your Email</label>
+                        <input id="email" name="email" type="email" placeholder="Your Email" required>
+                        <label class="sr-only" for="people">How many persons?</label>
+                        <select id="people" name="people" required>
+                            <option value="" selected disabled>How many persons?</option>
+                            <option>1 Person</option><option>2 Persons</option><option>3 Persons</option><option>4 Persons</option><option>5 or more</option>
+                        </select>
+                        <label class="sr-only" for="date">Booking date</label>
+                        <input id="date" name="date" type="date" required>
+                        <button class="btn" type="submit">BOOK NOW</button>
+                        <p class="form-message" id="formMessage" role="status"></p>
+                    </form>
+
+                    <!-- Replace this visual placeholder with the restaurant's real map when its address is available. -->
+                    <div class="map-placeholder" role="img" title="Map placeholder. Add the restaurant's real location here.">
+                        <div class="map-road road-one"></div><div class="map-road road-two"></div><div class="map-road road-three"></div>
+                        <div class="map-block block-one"></div><div class="map-block block-two"></div><div class="map-block block-three"></div><div class="map-block block-four"></div>
+                        <div class="map-pin">●</div>
+                        <div class="map-label"><strong>Our Restaurant</strong><span>Add your location here</span></div>
+                        <a class="map-link" href="https://www.openstreetmap.org/" target="_blank" rel="noopener">Open map</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section-space">
+            <div class="container">
+                <div class="section-heading"><h2>What Says Our Customers</h2></div>
+                <div class="testimonial-grid">
+                    <article class="testimonial-card">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        <h3>Moana Michell</h3><span>magna aliqua</span>
+                        <img src="./images/client1.jpg" alt="Customer portrait of Moana Michell">
+                    </article>
+                    <article class="testimonial-card">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        <h3>Mike Hamell</h3><span>magna aliqua</span>
+                        <img src="./images/client2.jpg" alt="Customer portrait of Mike Hamell">
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-column">
+                <h2>Contact Us</h2>
+                <a class="contact-link" href="#book">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.1 7 13 7 13s7-7.9 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                    <span>Location</span>
+                </a>
+                <a class="contact-link" href="tel:+011234567890">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.32.57 3.58.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.6 21 3 13.4 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.26.2 2.46.57 3.58a1 1 0 0 1-.24 1.02z"/></svg>
+                    <span>Call +01 1234567890</span>
+                </a>
+                <a class="contact-link" href="mailto:demo@gmail.com">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg>
+                    <span>demo@gmail.com</span>
+                </a>
+            </div>
+            <div class="footer-column footer-about">
+                <a class="footer-brand" href="#home">Feane</a>
+                <p>Necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin words, combined with</p>
+                <div class="social-links" title="Social media links">
+                    <a href="#home" title="Facebook"><span class="facebook-mark">f</span></a>
+                    <a href="#home" title="X">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.2h3.7l-8.1 9.2L24 22.9h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9zm-1.3 19.5h2L6.5 3.2H4.3z"/></svg>
+                    </a>
+                    <a href="#home" title="LinkedIn"><span class="linkedin-mark">in</span></a>
+                    <a href="#home" title="Instagram">
+                        <svg class="instagram-mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="instagram-dot" cx="17.5" cy="6.8" r="1"/></svg>
+                    </a>
+                    <a href="#home" title="Pinterest"><span class="pinterest-mark">P</span></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h2>Opening Hours</h2>
+                <p>Everyday</p>
+                <p>10.00 AM - 10.00 PM</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 All Rights Reserved By Free HTML Templates</p>
+            <p>© Distributed By ThemeWagon</p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
